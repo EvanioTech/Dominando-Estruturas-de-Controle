@@ -110,3 +110,18 @@ for (let i = 1; i <= 10; i++)
 {
     console.log("Tabudada de 5 : " + i + " Vezes 5 = " + i * 5)
 }
+
+let vidaPersonagem = 0
+
+for (let i = 0; i <= 100; i += 10)
+{
+    vidaPersonagem += 10
+    console.log("Tomou porção mágica " + i)
+}
+
+let count = 0
+
+while(count < 3) {
+    console.log("testando...")
+    count++
+}
