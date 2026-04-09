@@ -31,3 +31,71 @@ if (user ==="Jose" && cargo === "Casdastrador") {
    else {
     console.log("Algo deu errado")
 }  
+
+
+let people1 = "Visitante Cadastrado"
+let people2 = "Funcionário Cadastrado"
+let people3 = "Pessoa com comportamento estranho!"
+let people4 = "Dono"
+
+switch (people1) {
+    case "Funcionário Cadastrado":
+        console.log("Seja bem-vindo a mais um dia de Trabalho")
+        
+        break;
+    case "Visitante Cadastrado":
+        console.log("Seja bem-vindo, como posso ajudá-lo?")
+        
+        break;
+
+    default:
+        console.log("Identifique-se!!!")
+        break;
+}
+
+switch (people2) {
+    case "Funcionário Cadastrado":
+    case "Dono":
+        console.log("Seja bem-vindo a mais um dia de Trabalho")
+        
+        break;
+    case "Visitante Cadastrado":
+        console.log("Seja bem-vindo, como posso ajudá-lo?")
+        
+        break;
+
+    default:
+        console.log("Identifique-se!!!")
+        break;
+}
+
+switch (people3) {
+    case "Funcionário Cadastrado":
+        console.log("Seja bem-vindo a mais um dia de Trabalho")
+        
+        break;
+    case "Visitante Cadastrado":
+        console.log("Seja bem-vindo, como posso ajudá-lo?")
+        
+        break;
+
+    default:
+        console.log("Identifique-se!!!")
+        break;
+}
+
+switch (people4) {
+    case "Funcionário Cadastrado":
+    case "Dono":
+        console.log("Seja bem-vindo a mais um dia de Trabalho")
+        
+        break;
+    case "Visitante Cadastrado":
+        console.log("Seja bem-vindo, como posso ajudá-lo?")
+        
+        break;
+
+    default:
+        console.log("Identifique-se!!!")
+        break;
+}
