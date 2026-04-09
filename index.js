@@ -99,3 +99,14 @@ switch (people4) {
         console.log("Identifique-se!!!")
         break;
 }
+
+for (let i = 0; i < 10; i++)
+{
+    console.log(i)
+    console.log( i + " Adicionado + 1")
+}
+
+for (let i = 1; i <= 10; i++)
+{
+    console.log("Tabudada de 5 : " + i + " Vezes 5 = " + i * 5)
+}
