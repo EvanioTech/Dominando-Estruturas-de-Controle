@@ -125,3 +125,8 @@ while(count < 3) {
     console.log("testando...")
     count++
 }
+let conta = 0
+do {
+console.log("ola")
+conta++
+} while (conta <3)
